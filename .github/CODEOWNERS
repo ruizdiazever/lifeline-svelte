@@ -8,8 +8,10 @@
 /REVIEW.md         @ruizdiazever
 /package.json      @ruizdiazever
 /pnpm-lock.yaml    @ruizdiazever
+/pnpm-workspace.yaml @ruizdiazever
 /tsconfig.json     @ruizdiazever
 /svelte.config.js  @ruizdiazever
 /vite.config.ts    @ruizdiazever
 /src/**            @ruizdiazever
 /demo/**           @ruizdiazever
+/index.html        @ruizdiazever

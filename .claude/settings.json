@@ -23,8 +23,7 @@
       "Edit(/.claude/hooks/**)",
       "Edit(/.claude/settings*.json)",
       "Edit(/.claude/skills/verify/**)",
-      "Edit(/scripts/check.sh)",
-      "Edit(/tests/acceptance/**)"
+      "Edit(/scripts/check.sh)"
     ]
   },
   "hooks": {
