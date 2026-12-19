@@ -1,6 +1,7 @@
 # lifeline-svelte
 
-Interactive timeline component for Svelte 5 (runes mode), a port of Lifeline by evilrabbit. Published as npm package from `dist/` (svelte-package + publint).
+Before calling a change done, run `bash scripts/check.sh` and show its output.
+The demo verification is [.claude/skills/verify/SKILL.md](.claude/skills/verify/SKILL.md).
 
 ## Commands
 
