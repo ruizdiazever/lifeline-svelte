@@ -1,0 +1,15 @@
+# Files that decide what passes, and the risky paths. One owner today.
+# Branch protection is what makes a review required; without it this only
+# requests a reviewer.
+
+/.github/**        @ruizdiazever
+/.claude/**        @ruizdiazever
+/scripts/**        @ruizdiazever
+/REVIEW.md         @ruizdiazever
+/package.json      @ruizdiazever
+/pnpm-lock.yaml    @ruizdiazever
+/tsconfig.json     @ruizdiazever
+/svelte.config.js  @ruizdiazever
+/vite.config.ts    @ruizdiazever
+/src/**            @ruizdiazever
+/demo/**           @ruizdiazever
